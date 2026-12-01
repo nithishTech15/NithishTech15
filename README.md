@@ -170,11 +170,13 @@ object Nithishkumar {
 
 <div align="center">
 
-<a href="https://github.com/nithishTech15/Doctor-Clinic-appointment-management-app"><img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=nithishTech15&repo=Doctor-Clinic-appointment-management-app&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="MediConnect" /></a>
-<a href="https://github.com/nithishTech15/EventPlannerApp"><img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=nithishTech15&repo=EventPlannerApp&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="EventPlannerApp" /></a>
-<a href="https://github.com/nithishTech15/ProductTrack"><img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=nithishTech15&repo=ProductTrack&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="ProductTrack" /></a>
-<a href="https://github.com/nithishTech15/FaceDectetion"><img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=nithishTech15&repo=FaceDectetion&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="FaceDetection" /></a>
-<a href="https://github.com/nithishTech15/TaskFlow"><img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=nithishTech15&repo=TaskFlow&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="TaskFlow" /></a>
+| Project | About | Tech | Link |
+|:---|:---|:---:|:---:|
+| 🏥 **MediConnect** | Connects doctors, clinics, and patients on one platform for easy login, appointment booking, and secure medical access. | ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white) ![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white) | [![Repo](https://img.shields.io/badge/View-Repo-181717?style=flat-square&logo=github)](https://github.com/nithishTech15/Doctor-Clinic-appointment-management-app) |
+| 📅 **EventPlannerApp** | Event planning app with task assignment for organizers and teams. | ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white) | [![Repo](https://img.shields.io/badge/View-Repo-181717?style=flat-square&logo=github)](https://github.com/nithishTech15/EventPlannerApp) |
+| 📦 **ProductTrack** | Android app to track and manage products. | ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white) | [![Repo](https://img.shields.io/badge/View-Repo-181717?style=flat-square&logo=github)](https://github.com/nithishTech15/ProductTrack) |
+| 🧑‍💻 **FaceDetection** | Face detection app for Android. | ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white) | [![Repo](https://img.shields.io/badge/View-Repo-181717?style=flat-square&logo=github)](https://github.com/nithishTech15/FaceDectetion) |
+| ✅ **TaskFlow** | Task management app to organize daily work. | ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white) | [![Repo](https://img.shields.io/badge/View-Repo-181717?style=flat-square&logo=github)](https://github.com/nithishTech15/TaskFlow) |
 
 </div>
 
@@ -198,18 +200,14 @@ object Nithishkumar {
 
 <div align="center">
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=nithishTech15&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=3DDC84&icon_color=3DDC84" alt="GitHub stats" />
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nithishTech15&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=3DDC84" alt="Top languages" />
-
 <img src="https://streak-stats.demolab.com/?user=nithishTech15&theme=tokyonight&hide_border=true&background=0D1117&ring=3DDC84&fire=3DDC84&currStreakLabel=3DDC84" alt="GitHub streak" />
 
-<img src="https://github-profile-trophy.vercel.app/?username=nithishTech15&theme=algolia&no-frame=true&no-bg=true&margin-w=12&row=1" alt="Trophies" />
+<br/>
+
+![Followers](https://img.shields.io/github/followers/nithishTech15?style=for-the-badge&logo=github&color=073042)
+![Public Repos](https://img.shields.io/badge/Public_Repos-7-3DDC84?style=for-the-badge&logo=github&logoColor=white)
 
 </div>
-
-### 📈 Contribution Activity
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=nithishTech15&bg_color=0D1117&color=3DDC84&line=3DDC84&point=FFFFFF&area=true&hide_border=true" width="100%" alt="Activity graph" />
 
 ### 🐍 Contribution Snake
 
@@ -218,8 +216,6 @@ object Nithishkumar {
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:3DDC84,100:073042&height=3" width="100%" alt="divider" />
 
 <div align="center">
-
-<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Quote" />
 
 ⭐ *If you like my projects, give them a star!* ⭐
 
