@@ -1,8 +1,8 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:3DDC84,100:073042&height=220&section=header&text=Nithishkumar%20K&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Android%20%26%20Flutter%20App%20Developer&descSize=20&descAlignY=58" width="100%" alt="header" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:3DDC84,100:073042&height=220&section=header&text=Nithishkumar%20K&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Android%20and%20Flutter%20App%20Developer&descSize=20&descAlignY=58" width="100%" alt="header" />
 
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=3DDC84&center=true&vCenter=true&width=700&lines=Android+App+Developer;Kotlin+%7C+Jetpack+Compose;Flutter+%26+Dart+Developer;Published+apps+on+Play+Store+%26+App+Store;Open+to+Freelance+Projects)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=3DDC84&center=true&vCenter=true&width=700&lines=Android+App+Developer;Kotlin+%7C+Jetpack+Compose;Flutter+and+Dart+Developer;Published+apps+on+Play+Store+and+App+Store;Open+to+Freelance+Projects)](https://git.io/typing-svg)
 
 ![Profile Views](https://komarev.com/ghpvc/?username=nithishTech15&label=Profile+Views&color=3DDC84&style=for-the-badge)
 ![Followers](https://img.shields.io/github/followers/nithishTech15?style=for-the-badge&logo=github&color=073042)
